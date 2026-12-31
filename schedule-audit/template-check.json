@@ -1,0 +1,39 @@
+{
+  "changes": [
+    {
+      "category": "structural columns",
+      "parameter": "qa family class",
+      "status": "missing",
+      "expected": {
+        "scope": "type",
+        "data_type": "text"
+      },
+      "actual": null
+    },
+    {
+      "category": "structural columns",
+      "parameter": "qa review note",
+      "status": "extra",
+      "expected": null,
+      "actual": {
+        "scope": "instance",
+        "data_type": "text"
+      }
+    },
+    {
+      "category": "structural rebar",
+      "parameter": "qa design length",
+      "status": "changed",
+      "expected": {
+        "scope": "instance",
+        "data_type": "length"
+      },
+      "actual": {
+        "scope": "type",
+        "data_type": "length"
+      }
+    }
+  ],
+  "expected_bindings": 3,
+  "actual_bindings": 3
+}

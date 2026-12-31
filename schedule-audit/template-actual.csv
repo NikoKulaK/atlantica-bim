@@ -1,0 +1,4 @@
+category,parameter,scope,data_type
+Structural Rebar,QA Position,instance,text
+Structural Rebar,QA Design Length,type,length
+Structural Columns,QA Review Note,instance,text

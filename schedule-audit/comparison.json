@@ -1,0 +1,70 @@
+{
+  "changes": [
+    {
+      "mark": "R02",
+      "diameter_mm": "16",
+      "length_mm": "1250",
+      "status": "removed",
+      "before": {
+        "mark": "R02",
+        "diameter_mm": "16",
+        "length_mm": "1250",
+        "quantity": 4,
+        "calculated_mass_kg": "7.892",
+        "declared_mass_kg": "7.892"
+      },
+      "after": null
+    },
+    {
+      "mark": "R02",
+      "diameter_mm": "16",
+      "length_mm": "1255",
+      "status": "added",
+      "before": null,
+      "after": {
+        "mark": "R02",
+        "diameter_mm": "16",
+        "length_mm": "1255",
+        "quantity": 4,
+        "calculated_mass_kg": "7.923",
+        "declared_mass_kg": "7.924"
+      }
+    },
+    {
+      "mark": "R03",
+      "diameter_mm": "8",
+      "length_mm": "500",
+      "status": "removed",
+      "before": {
+        "mark": "R03",
+        "diameter_mm": "8",
+        "length_mm": "500",
+        "quantity": 6,
+        "calculated_mass_kg": "1.184",
+        "declared_mass_kg": "1.184"
+      },
+      "after": null
+    },
+    {
+      "mark": "R04",
+      "diameter_mm": "8",
+      "length_mm": "500",
+      "status": "added",
+      "before": null,
+      "after": {
+        "mark": "R04",
+        "diameter_mm": "8",
+        "length_mm": "500",
+        "quantity": 8,
+        "calculated_mass_kg": "1.578",
+        "declared_mass_kg": "1.578"
+      }
+    }
+  ],
+  "reference_issues": [],
+  "candidate_issues": [],
+  "reference_total_quantity": 20,
+  "candidate_total_quantity": 22,
+  "reference_calculated_mass_kg": "17.954",
+  "candidate_calculated_mass_kg": "18.380"
+}
