@@ -1,5 +1,26 @@
 # Atlantica BIM
 
+**Independent BIM automation toolkit for structural engineers.** Open-source technical previews based on practical reinforcement and documentation workflows.
+
+## Available modules
+
+| Module | What is available today | Demo |
+| --- | --- | --- |
+| Reinforcement support layout | Geometric candidate centres for slab reinforcement supports, openings, clearance and stagger; read-only Revit 2023 adapter | [25-second video](atlantica-demo.mp4) |
+| Detail schedule audit | Compare exported reinforcement schedules: marks, lengths, diameters, quantities and approximate masses | [15-second video](schedule-audit/schedule-preview.mp4) · [Code & tests](schedule-audit/) |
+| Template manifest audit | Check exported parameter names, categories, instance/type bindings and data types | [15-second video](schedule-audit/template-preview.mp4) · [Code & tests](schedule-audit/) |
+
+## Roadmap — coming next
+
+- **Automatic pylon reinforcement in Revit — in development.** Parametric longitudinal and transverse reinforcement, geometry checks, schedules and drawing views. Work in progress; no production release yet.
+- **Native bar bending schedules and detail sketches.** Associative lengths, separate bend radii and mandrel diameters, position marks and quantities.
+- **Reinforcement material summaries and drawing documentation.** Schedule consistency, quantities, sheet layout and verification on synthetic Revit models.
+- **Reinforcement support placement.** Extend the current geometric preview to native family placement and independently verify physical contact with reinforcement meshes.
+
+Follow the repository for updates. Please report issues using synthetic examples; no confidential model or company data is needed.
+
+## Reinforcement support layout demo
+
 ![Atlantica BIM — 25-second synthetic geometry demonstration](atlantica-preview.gif)
 
 *Demo: computed candidate centres from the published geometry engine, not a live Revit recording. Rectangular footprints 400 × 260 mm with 100 mm clearance. The same synthetic slab yields 33 centres without an opening, 29 with an opening, and 18 after increasing pitch.*
