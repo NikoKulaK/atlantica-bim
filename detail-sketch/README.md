@@ -34,4 +34,4 @@ All rows also require mark, shape, bar_diameter_mm, declared_length_mm and quant
 
 See `example.csv`. Use synthetic examples only for issues.
 
-MIT; [license](../LICENSE). Author: Бессмельцев Николай Николаевич.
+MIT; [license](../LICENSE). Author: Bessmeltsev Nikolai.
