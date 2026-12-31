@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>Atlantica BIM — Support Preview</Name>
+    <Assembly>REPLACE_WITH_ABSOLUTE_DLL_PATH</Assembly>
+    <AddInId>f0c15321-8e38-45a0-a6aa-b25a436124cf</AddInId>
+    <FullClassName>Atlantica.Bim.SupportPreview</FullClassName>
+    <VendorId>ATBC</VendorId>
+    <VendorDescription>Independent open source BIM tool</VendorDescription>
+    <Text>Atlantica BIM — Support Preview</Text>
+  </AddIn>
+</RevitAddIns>

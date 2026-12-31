@@ -1,0 +1,9 @@
+build/
+*.dll
+*.exe
+*.pdb
+*.rvt
+*.rte
+*.rfa
+*.pdf
+support-preview.csv
