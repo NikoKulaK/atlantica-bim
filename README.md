@@ -1,5 +1,11 @@
 # Atlantica BIM
 
+![Atlantica BIM — 25-second synthetic geometry demonstration](atlantica-preview.gif)
+
+*Demo: computed candidate centres from the published geometry engine, not a live Revit recording. Rectangular footprints 400 × 260 mm with 100 mm clearance. The same synthetic slab yields 33 centres without an opening, 29 with an opening, and 18 after increasing pitch.*
+
+[Документация на русском](README.ru.md)
+
 Independent open-source BIM tools for structural engineers. The initial module is the real geometric support-layout planner extracted from a separately maintained Revit automation project, with a new read-only Revit adapter. It is not affiliated with any company or Autodesk.
 
 ## What v0.2.0 does
