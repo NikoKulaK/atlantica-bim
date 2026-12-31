@@ -1,0 +1,5 @@
+﻿mark;shape;diameter_mm;declared_length_mm;quantity;bend_labels;sketch
+A01;L;16;1300;8;R40;A01.png
+A02;U;12;1600;4;R30 / R42;A02.png
+A03;PIN180;10;850;12;Ø60;A03.png
+A04;TIE135;12;2100;6;R36 / Ø60;A04.png

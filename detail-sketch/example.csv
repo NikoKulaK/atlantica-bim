@@ -1,0 +1,5 @@
+mark;shape;bar_diameter_mm;width_mm;height_mm;upper_mm;tail_mm;left_height_mm;right_height_mm;left_tail_mm;right_tail_mm;axis_radius_1_mm;axis_radius_2_mm;declared_length_mm;quantity
+A01;L;16;900;450;;;;;;;48;;1300;8
+A02;U;12;800;300;550;;;;;;36;48;1600;4
+A03;PIN180;10;600;;;;80;80;100;100;35;;850;12
+A04;TIE135;12;800;220;;100;;;;;42;36;2100;6
