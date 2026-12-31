@@ -9,7 +9,7 @@ using Autodesk.Revit.DB;
 using Autodesk.Revit.UI;
 using Forms = System.Windows.Forms;
 
-[assembly: System.Reflection.AssemblyCompany("Бессмельцев Николай Николаевич")]
+[assembly: System.Reflection.AssemblyCompany("Bessmeltsev Nikolai")]
 [assembly: System.Reflection.AssemblyProduct("Atlantica BIM")]
 [assembly: System.Reflection.AssemblyVersion("0.2.0.0")]
 
