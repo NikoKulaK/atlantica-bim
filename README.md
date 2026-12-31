@@ -45,4 +45,4 @@ Follow the repository for updates. Please report issues with synthetic geometry 
 
 ## License
 
-[MIT](LICENSE). Author: Бессмельцев Николай Николаевич.
+[MIT](LICENSE). Author: Bessmeltsev Nikolai.
