@@ -1,0 +1,36 @@
+name: Synthetic tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-2022
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        with:
+          persist-credentials: false
+      - name: Support layout tests
+        shell: powershell
+        run: |
+          $vswhere = Join-Path ${env:ProgramFiles(x86)} 'Microsoft Visual Studio\Installer\vswhere.exe'
+          $csc = & $vswhere -latest -products '*' -requires Microsoft.Component.MSBuild -find 'MSBuild\**\Bin\Roslyn\csc.exe' | Select-Object -First 1
+          if (!$csc -or !(Test-Path -LiteralPath $csc)) { throw 'Roslyn C# compiler not found' }
+          .\build.ps1 -Compiler $csc -TestsOnly
+      - name: Detail sketch tests
+        shell: powershell
+        run: .\detail-sketch\build.ps1 -TestsOnly
+      - name: Schedule and template audit tests
+        shell: powershell
+        working-directory: schedule-audit
+        run: |
+          python -c "import sys; assert sys.version_info >= (3, 10), sys.version"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m unittest -v
