@@ -1,5 +1,7 @@
 # Atlantica BIM
 
+[![Synthetic tests](https://github.com/NikoKulaK/atlantica-bim/actions/workflows/synthetic-tests.yml/badge.svg?branch=main)](https://github.com/NikoKulaK/atlantica-bim/actions/workflows/synthetic-tests.yml)
+
 Independent, open-source BIM tools for structural engineers. Reinforcement support layout, bar detail sketches, and quality checks for schedules and template parameters.
 
 ![Atlantica BIM — 33-second overview of the published tools and pylon reinforcement roadmap](atlantica-overview.gif)
