@@ -1,5 +1,7 @@
 # Atlantica BIM — открытые BIM-инструменты
 
+[![Synthetic tests](https://github.com/NikoKulaK/atlantica-bim/actions/workflows/synthetic-tests.yml/badge.svg?branch=main)](https://github.com/NikoKulaK/atlantica-bim/actions/workflows/synthetic-tests.yml)
+
 Первый модуль — оригинальный алгоритм раскладки опор («лягушек») в плане плиты, выделенный из собственной разработки Bessmeltsev Nikolai. Добавлена отдельная команда Revit 2023 для предварительной проверки.
 
 - Учитывает прямолинейный контур, отверстия, отступы, габариты, шаг и шахматное смещение.
